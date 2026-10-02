@@ -38,5 +38,3 @@ ZPP is disabled by default.
 - Configuration changes without restarting the server.
 
 Each world's settings are stored in its `zpp.json` file.
-
-See [Commands](Commands.md) for the complete command reference.
